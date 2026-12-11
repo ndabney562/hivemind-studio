@@ -14,8 +14,6 @@
 
 <br/>
 
-<br/>
-
 ## Overview
 
 `hivemind-studio` hosts the static web presence and privacy documentation required for HiveMind Studio's social publishing integrations and OAuth verification.
@@ -35,16 +33,10 @@
 
 ## Connected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top"><b>HiveMind Legal</b><br/><sub>Terms of service, privacy policies & verification</sub><br/><a href="https://ndabney562.github.io/hivemind-studio-legal/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio-legal">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI iOS app home & privacy docs</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b>HiveMind (Phone App)</b><br/><sub>Phone-first PWA & Shortcuts AI router</sub><br/><a href="https://ndabney562.github.io/hivemind-app/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-app">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveDesign</b><br/><sub>Shared SwiftUI design tokens & components</sub><br/><a href="https://github.com/ndabney562/hive-design">Repository</a></td>
-  </tr>
-</table>
+- **HiveMind Legal** — Terms of service, privacy policies & verification · [**Live**](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal)
+- **HiveMind AI (HiveTempo)** — HiveMind AI iOS app home & privacy docs · [**Live**](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site)
+- **HiveMind (Phone App)** — Phone-first PWA & Shortcuts AI router · [**Live**](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app)
+- **HiveDesign** — Shared SwiftUI design tokens & components · [Repository](https://github.com/ndabney562/hive-design)
 
 <br/>
 
