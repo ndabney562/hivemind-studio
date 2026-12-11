@@ -6,15 +6,13 @@
   <img alt="HiveMind Studio" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivemind-studio-dark.svg" width="100%">
 </picture>
 
-<h1>HiveMind Studio</h1>
+<br/>
 
-<p><b>Public home page and privacy policy for the HiveMind Studio social publishing platform</b></p>
-
-<p><a href="https://ndabney562.github.io/hivemind-studio/"><b>Visit Site</b></a> · <code>HTML · GitHub Pages · Social Publishing</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/hivemind-studio/"><b>Visit Site</b></a> · <code>HTML · GitHub Pages · Social Publishing</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -37,12 +35,16 @@
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **HiveMind Legal** | Terms of service, privacy policies & verification | [Live](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal) |
-| **HiveMind AI (HiveTempo)** | HiveMind AI iOS app home & privacy docs | [Live](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site) |
-| **HiveMind (Phone App)** | Phone-first PWA & Shortcuts AI router | [Live](https://ndabney562.github.io/hivemind-app/) · [Repository](https://github.com/ndabney562/hivemind-app) |
-| **HiveDesign** | Shared SwiftUI design tokens & components | [Repository](https://github.com/ndabney562/hive-design) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind Legal</b><br/><sub>Terms of service, privacy policies & verification</sub><br/><a href="https://ndabney562.github.io/hivemind-studio-legal/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio-legal">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI iOS app home & privacy docs</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind (Phone App)</b><br/><sub>Phone-first PWA & Shortcuts AI router</sub><br/><a href="https://ndabney562.github.io/hivemind-app/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-app">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveDesign</b><br/><sub>Shared SwiftUI design tokens & components</sub><br/><a href="https://github.com/ndabney562/hive-design">Repository</a></td>
+  </tr>
+</table>
 
 <br/>
 
