@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** Public home page and privacy documentation for HiveMind Studio's multi-channel social publishing platform.
+
 <br/>
 
 ## Overview
