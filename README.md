@@ -13,7 +13,7 @@
 </div>
 
 > [!TIP]
-> **TL;DR:** Public home page and privacy documentation for HiveMind Studio's multi-channel social publishing platform.
+> **TL;DR:** Home page and privacy policy for **HiveMind Studio**, a personal multi-channel social publishing and analytics tool.
 
 <br/>
 
